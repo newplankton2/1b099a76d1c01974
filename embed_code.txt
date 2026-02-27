@@ -1,0 +1,9 @@
+Video URL:
+https://newplankton2.github.io/player/?list=https://raw.githubusercontent.com/newplankton2/1b099a76d1c01974/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://newplankton2.github.io/player/?list=https://raw.githubusercontent.com/newplankton2/1b099a76d1c01974/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/e62ad86ec162c18e868fa825e46f1ab0.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/4915f23c8224608c41e29de59e827d2a.ass

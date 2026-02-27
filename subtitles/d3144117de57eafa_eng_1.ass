@@ -1,0 +1,313 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 960
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.67,0:00:10.88,Default,,0,0,0,,{\an8}- [mysterious music playing]\N- [fire roaring]
+Dialogue: 0,0:00:12.96,0:00:15.75,Default,,0,0,0,,[Drew] No, I am not leaving you again.
+Dialogue: 0,0:00:17.05,0:00:20.13,Default,,0,0,0,,- What are you doing?\N- I'm putting you first.
+Dialogue: 0,0:00:20.21,0:00:22.29,Default,,0,0,0,,Whitley! [screaming]
+Dialogue: 0,0:00:23.42,0:00:24.92,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:00:25.76,0:00:28.59,Default,,0,0,0,,[suspenseful music playing]
+Dialogue: 0,0:00:32.26,0:00:34.30,Default,,0,0,0,,Whoa! [grunts]
+Dialogue: 0,0:00:42.13,0:00:43.46,Default,,0,0,0,,Catlords.
+Dialogue: 0,0:00:45.13,0:00:47.13,Default,,0,0,0,,[Whitley and guards grunting]
+Dialogue: 0,0:00:49.55,0:00:51.38,Default,,0,0,0,,[Whitley panting]
+Dialogue: 0,0:00:51.46,0:00:54.71,Default,,0,0,0,,- Time to give up the fight.\N- I don't take orders from puppets.
+Dialogue: 0,0:00:54.80,0:00:57.26,Default,,0,0,0,,- Who's really behind this invasion?\N- [man] I am.
+Dialogue: 0,0:00:57.34,0:00:59.63,Default,,0,0,0,,[intense music playing]
+Dialogue: 0,0:01:03.80,0:01:07.51,Default,,0,0,0,,- Bring me anyone loyal to the Wolf.\N- [snaps fingers]
+Dialogue: 0,0:01:11.26,0:01:12.55,Default,,0,0,0,,[guard grunting]
+Dialogue: 0,0:01:14.21,0:01:15.54,Default,,0,0,0,,- [guards yell]\N- [blades slice]
+Dialogue: 0,0:01:18.21,0:01:21.63,Default,,0,0,0,,Do you hear that? Cape Gala has fallen.
+Dialogue: 0,0:01:21.71,0:01:23.79,Default,,0,0,0,,Not if I have anything to do with it.
+Dialogue: 0,0:01:25.46,0:01:28.04,Default,,0,0,0,,- [clears throat] More oysters, anyone?\N- [Broghan yells]
+Dialogue: 0,0:01:28.92,0:01:32.30,Default,,0,0,0,,Why don't you drop the act\Nand bring me my sister safe and sound?
+Dialogue: 0,0:01:32.38,0:01:33.42,Default,,0,0,0,,[Lucas] Broghan…
+Dialogue: 0,0:01:33.51,0:01:34.34,Default,,0,0,0,,[Broghan] Huh?
+Dialogue: 0,0:01:35.67,0:01:39.34,Default,,0,0,0,,- You didn't say "please."\N- Just do as he says.
+Dialogue: 0,0:01:39.42,0:01:42.92,Default,,0,0,0,,You… You should have run\Nwhile you had the chance.
+Dialogue: 0,0:01:43.01,0:01:43.97,Default,,0,0,0,,Guards, arrest him!
+Dialogue: 0,0:01:44.71,0:01:47.21,Default,,0,0,0,,That's not going to work, I'm afraid.
+Dialogue: 0,0:01:47.30,0:01:48.13,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:01:49.42,0:01:53.84,Default,,0,0,0,,[Lucas] And please don't tire yourselves.\NI'm merely the welcome party.
+Dialogue: 0,0:01:54.42,0:01:56.13,Default,,0,0,0,,Welcome party? For who?
+Dialogue: 0,0:01:56.21,0:01:58.96,Default,,0,0,0,,[shushing] He's coming.
+Dialogue: 0,0:01:59.76,0:02:01.51,Default,,0,0,0,,[suspenseful music playing]
+Dialogue: 0,0:02:08.63,0:02:10.80,Default,,0,0,0,,[guard grunting weakly]
+Dialogue: 0,0:02:12.55,0:02:14.47,Default,,0,0,0,,- [groans]\N- [Whitley gasps]
+Dialogue: 0,0:02:18.30,0:02:19.55,Default,,0,0,0,,Cousin Orsino.
+Dialogue: 0,0:02:20.67,0:02:22.42,Default,,0,0,0,,[kisses] Right on time.
+Dialogue: 0,0:02:23.09,0:02:30.01,Default,,0,0,0,,[eerie music plays]
+Dialogue: 0,0:02:35.01,0:02:37.34,Default,,0,0,0,,{\an8}The troops are assembled, Lord Bergan.
+Dialogue: 0,0:02:37.42,0:02:38.67,Default,,0,0,0,,{\an8}[Duke Bergan grunts]
+Dialogue: 0,0:02:39.84,0:02:41.55,Default,,0,0,0,,{\an8}[inspirational music playing]
+Dialogue: 0,0:02:41.63,0:02:44.55,Default,,0,0,0,,{\an8}This is our day of reckoning.
+Dialogue: 0,0:02:45.42,0:02:49.71,Default,,0,0,0,,Let them come.\NLet them try to take this city.
+Dialogue: 0,0:02:49.80,0:02:54.55,Default,,0,0,0,,Let them try to scale these walls,\Nbecause they will fail.
+Dialogue: 0,0:02:54.63,0:02:58.59,Default,,0,0,0,,While Highcliff stands strong, so do we.
+Dialogue: 0,0:02:58.67,0:03:02.50,Default,,0,0,0,,We will stay. We will fight!
+Dialogue: 0,0:03:02.59,0:03:06.26,Default,,0,0,0,,And I say, "Let them come!"
+Dialogue: 0,0:03:06.34,0:03:07.38,Default,,0,0,0,,[troops cheering]
+Dialogue: 0,0:03:07.46,0:03:08.63,Default,,0,0,0,,[booming]
+Dialogue: 0,0:03:12.71,0:03:14.50,Default,,0,0,0,,- [exploding]\N- [both wince]
+Dialogue: 0,0:03:14.59,0:03:17.76,Default,,0,0,0,,Bergan, are you sure?\NCan the city survive this?
+Dialogue: 0,0:03:18.46,0:03:19.46,Default,,0,0,0,,It has to.
+Dialogue: 0,0:03:28.46,0:03:30.29,Default,,0,0,0,,Well, where is the Wolf?
+Dialogue: 0,0:03:30.38,0:03:31.42,Default,,0,0,0,,Escaped.
+Dialogue: 0,0:03:31.51,0:03:34.22,Default,,0,0,0,,He's probably halfway to Highcliff by now.\NWhen he returns--
+Dialogue: 0,0:03:34.30,0:03:36.93,Default,,0,0,0,,Clearly, the girl knows nothing,\NYour Highness.
+Dialogue: 0,0:03:37.01,0:03:38.72,Default,,0,0,0,,Drew could be anywhere by now.
+Dialogue: 0,0:03:38.80,0:03:40.34,Default,,0,0,0,,Right. Anywhere.
+Dialogue: 0,0:03:41.13,0:03:43.09,Default,,0,0,0,,[yells angrily] They're playing us!
+Dialogue: 0,0:03:43.17,0:03:44.21,Default,,0,0,0,,[Gretchen cries out]
+Dialogue: 0,0:03:44.76,0:03:48.14,Default,,0,0,0,,Looks like your young guest\Nleft his manners at home, comrade.
+Dialogue: 0,0:03:48.21,0:03:51.59,Default,,0,0,0,,You will speak only when I command it!
+Dialogue: 0,0:03:51.67,0:03:54.21,Default,,0,0,0,,Remove the Lady Whitley to her cell.
+Dialogue: 0,0:03:54.30,0:03:55.22,Default,,0,0,0,,Alone.
+Dialogue: 0,0:03:55.30,0:03:56.30,Default,,0,0,0,,[Whitley scoffs]
+Dialogue: 0,0:03:58.05,0:03:59.88,Default,,0,0,0,,We play along, for now.
+Dialogue: 0,0:04:00.92,0:04:04.50,Default,,0,0,0,,And saddle my horse.\NI'll find the Wolf myself.
+Dialogue: 0,0:04:04.59,0:04:07.09,Default,,0,0,0,,I assure you there is no greater huntsman.
+Dialogue: 0,0:04:07.17,0:04:08.17,Default,,0,0,0,,No greater sh--
+Dialogue: 0,0:04:08.26,0:04:10.34,Default,,0,0,0,,[man] Permission to volunteer,\NYour Highness.
+Dialogue: 0,0:04:10.84,0:04:13.76,Default,,0,0,0,,Who presumes to interrupt their prince?
+Dialogue: 0,0:04:13.84,0:04:16.67,Default,,0,0,0,,Mm. The Wolf's own brother.
+Dialogue: 0,0:04:16.76,0:04:21.64,Default,,0,0,0,,Trent, I was waiting for you to step up.\NWhat did you have in mind?
+Dialogue: 0,0:04:21.71,0:04:22.75,Default,,0,0,0,,But we agreed that I--
+Dialogue: 0,0:04:22.84,0:04:25.09,Default,,0,0,0,,[Trent] A little something\Nwe learned on the farm.
+Dialogue: 0,0:04:25.17,0:04:28.21,Default,,0,0,0,,If you wanna catch a Wolf,\Nyou need a trap.
+Dialogue: 0,0:04:28.30,0:04:31.26,Default,,0,0,0,,And to set a trap? You need bait.
+Dialogue: 0,0:04:31.34,0:04:34.38,Default,,0,0,0,,[chuckles] Spoken like a true huntsman.
+Dialogue: 0,0:04:35.55,0:04:37.55,Default,,0,0,0,,[mysterious music playing]
+Dialogue: 0,0:04:38.34,0:04:39.84,Default,,0,0,0,,[Drew panting]
+Dialogue: 0,0:04:44.63,0:04:47.71,Default,,0,0,0,,Sorry, Whitley.\NI'm not leaving without you.
+Dialogue: 0,0:04:48.34,0:04:49.34,Default,,0,0,0,,Any of you.
+Dialogue: 0,0:04:50.26,0:04:52.18,Default,,0,0,0,,[horn blowing]
+Dialogue: 0,0:04:52.26,0:04:57.68,Default,,0,0,0,,[herald] Prince Lucas of Westland,\Nfuture king of the Seven Realms of Lyssia,
+Dialogue: 0,0:04:57.76,0:05:02.51,Default,,0,0,0,,demands his subjects make way\Nfor the royal carriage.
+Dialogue: 0,0:05:02.59,0:05:07.13,Default,,0,0,0,,The Lady Gretchen will depart\Nfrom the Sky Stable at sunrise.
+Dialogue: 0,0:05:07.21,0:05:09.04,Default,,0,0,0,,[horn blowing]
+Dialogue: 0,0:05:09.76,0:05:12.09,Default,,0,0,0,,Yeah, and I'll be waiting for her.
+Dialogue: 0,0:05:15.84,0:05:17.67,Default,,0,0,0,,[pensive music playing]
+Dialogue: 0,0:05:21.05,0:05:22.30,Default,,0,0,0,,[clears throat]
+Dialogue: 0,0:05:22.88,0:05:24.59,Default,,0,0,0,,Did you want something?
+Dialogue: 0,0:05:24.67,0:05:29.84,Default,,0,0,0,,My father asked me to give you this.\NA small token of our gratitude.
+Dialogue: 0,0:05:32.13,0:05:33.42,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:05:33.51,0:05:36.51,Default,,0,0,0,,You'll find me a wealthy\Nand generous ally.
+Dialogue: 0,0:05:36.59,0:05:40.84,Default,,0,0,0,,I have no interest in prizes,\NPrince Lucas.
+Dialogue: 0,0:05:40.92,0:05:43.25,Default,,0,0,0,,All I require is your trust.
+Dialogue: 0,0:05:43.76,0:05:45.18,Default,,0,0,0,,Do as I say.
+Dialogue: 0,0:05:45.26,0:05:50.26,Default,,0,0,0,,Do not fail me,\Nand the world will be yours.
+Dialogue: 0,0:05:56.63,0:05:57.71,Default,,0,0,0,,[horse whinnies]
+Dialogue: 0,0:05:57.80,0:05:58.63,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:01.63,0:06:03.80,Default,,0,0,0,,[Drew growls, grunts]
+Dialogue: 0,0:06:20.05,0:06:21.38,Default,,0,0,0,,[door slides open]
+Dialogue: 0,0:06:23.26,0:06:24.26,Default,,0,0,0,,[door slides closed]
+Dialogue: 0,0:06:24.34,0:06:26.42,Default,,0,0,0,,I know, I know. "What kept me?"
+Dialogue: 0,0:06:26.51,0:06:27.47,Default,,0,0,0,,Still--
+Dialogue: 0,0:06:27.55,0:06:30.80,Default,,0,0,0,,Better late than never, little brother.
+Dialogue: 0,0:06:30.88,0:06:34.42,Default,,0,0,0,,- [gasps] Trent?\N- I've waited a long time for this!
+Dialogue: 0,0:06:34.51,0:06:35.80,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:06:35.88,0:06:36.84,Default,,0,0,0,,Get off!
+Dialogue: 0,0:06:40.71,0:06:41.79,Default,,0,0,0,,[exploding]
+Dialogue: 0,0:06:45.26,0:06:48.89,Default,,0,0,0,,[Hector] Put out the light.\NUnlight the spark. [blows]
+Dialogue: 0,0:06:48.96,0:06:50.96,Default,,0,0,0,,[eerie music playing]
+Dialogue: 0,0:06:52.34,0:06:53.55,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:57.96,0:06:59.17,Default,,0,0,0,,[exhales in relief]
+Dialogue: 0,0:06:59.26,0:07:02.26,Default,,0,0,0,,- [ominous sting]\N- [Hector screams, pants]
+Dialogue: 0,0:07:03.30,0:07:04.97,Default,,0,0,0,,- [exploding]\N- [Ringlin gasps]
+Dialogue: 0,0:07:05.80,0:07:08.72,Default,,0,0,0,,…the spark.\NRelease the spirit to the dark. [blows]
+Dialogue: 0,0:07:08.80,0:07:14.13,Default,,0,0,0,,[grunts] You know what? Keep your money.\NI'm out of here, with or without you.
+Dialogue: 0,0:07:14.21,0:07:17.71,Default,,0,0,0,,[blows] Put out the light.\NUnlight the spark. Put out the light…
+Dialogue: 0,0:07:17.80,0:07:21.68,Default,,0,0,0,,- You're wasting your time.\N- Unlight the spark. [blows]
+Dialogue: 0,0:07:22.30,0:07:24.84,Default,,0,0,0,,- Put out the light. Unlight--\N- Honestly.
+Dialogue: 0,0:07:24.92,0:07:28.30,Default,,0,0,0,,Anyone would think\Nyou don't like having me around.
+Dialogue: 0,0:07:28.38,0:07:32.05,Default,,0,0,0,,I don't know what you mean.\NBe quiet! Put out the… Put…
+Dialogue: 0,0:07:32.13,0:07:33.09,Default,,0,0,0,,Enough.
+Dialogue: 0,0:07:33.67,0:07:35.71,Default,,0,0,0,,Chant all you want,
+Dialogue: 0,0:07:35.80,0:07:40.05,Default,,0,0,0,,but you sealed our fates the day\Nyou threw me off that balcony.
+Dialogue: 0,0:07:40.13,0:07:41.59,Default,,0,0,0,,But… but I didn't! [wails]
+Dialogue: 0,0:07:41.67,0:07:43.21,Default,,0,0,0,,We are bound together.
+Dialogue: 0,0:07:43.80,0:07:48.22,Default,,0,0,0,,And right now, we escape together.
+Dialogue: 0,0:07:48.30,0:07:50.47,Default,,0,0,0,,I won't abandon my friends.
+Dialogue: 0,0:07:50.55,0:07:53.88,Default,,0,0,0,,[Vincent] You'll do as you're told,\Njust like always.
+Dialogue: 0,0:07:54.88,0:07:56.67,Default,,0,0,0,,Now, get packing.
+Dialogue: 0,0:07:58.51,0:08:00.51,Default,,0,0,0,,[distant explosions]
+Dialogue: 0,0:08:04.01,0:08:09.47,Default,,0,0,0,,[laughs] You see that, old Bear?\NYour defeat, riding the waves to meet you.
+Dialogue: 0,0:08:09.55,0:08:12.34,Default,,0,0,0,,You should've surrendered\Nwhen you had the chance!
+Dialogue: 0,0:08:13.51,0:08:17.51,Default,,0,0,0,,[Duke Bergan] I should have defeated him\Nwhen I had the chance. [yells angrily]
+Dialogue: 0,0:08:19.71,0:08:22.00,Default,,0,0,0,,Oh, your aim is improving, Bergan.
+Dialogue: 0,0:08:22.09,0:08:25.05,Default,,0,0,0,,[growls lowly] You're late.\NWe have a counterattack to plan.
+Dialogue: 0,0:08:25.13,0:08:28.67,Default,,0,0,0,,No, we have an evacuation to plan.\NYou've seen what's coming.
+Dialogue: 0,0:08:28.76,0:08:30.84,Default,,0,0,0,,They don't know the city like we do.
+Dialogue: 0,0:08:30.92,0:08:32.75,Default,,0,0,0,,- Bergan!\N- We have the advantage.
+Dialogue: 0,0:08:32.84,0:08:36.26,Default,,0,0,0,,We have nothing!\NWe are outnumbered and surrounded.
+Dialogue: 0,0:08:36.34,0:08:38.76,Default,,0,0,0,,We must evacuate the city. Now!
+Dialogue: 0,0:08:39.26,0:08:42.34,Default,,0,0,0,,[sighs] I know what's coming,\NYour Majesty,
+Dialogue: 0,0:08:43.09,0:08:46.30,Default,,0,0,0,,and for that reason, I cannot leave.
+Dialogue: 0,0:08:47.67,0:08:48.50,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:08:49.46,0:08:53.17,Default,,0,0,0,,This is our destiny,\Nand if you want to stop us, you--
+Dialogue: 0,0:08:54.26,0:08:55.97,Default,,0,0,0,,[sighs softly]
+Dialogue: 0,0:08:57.92,0:08:59.09,Default,,0,0,0,,[exploding]
+Dialogue: 0,0:08:59.17,0:09:00.34,Default,,0,0,0,,[soldier] Help me!
+Dialogue: 0,0:09:05.71,0:09:09.25,Default,,0,0,0,,Hey, hey! Get back to your post.\NYou have to open the gate.
+Dialogue: 0,0:09:09.34,0:09:10.97,Default,,0,0,0,,The Catlords are coming!
+Dialogue: 0,0:09:23.30,0:09:25.30,Default,,0,0,0,,[townspeople screaming]
+Dialogue: 0,0:09:27.84,0:09:29.22,Default,,0,0,0,,[Hector yelps]
+Dialogue: 0,0:09:30.84,0:09:31.80,Default,,0,0,0,,[wails]
+Dialogue: 0,0:09:32.51,0:09:33.97,Default,,0,0,0,,[explosions rumbling]
+Dialogue: 0,0:09:36.92,0:09:38.92,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:09:44.30,0:09:45.51,Default,,0,0,0,,[Queen Amelie startles]
+Dialogue: 0,0:09:45.59,0:09:48.17,Default,,0,0,0,,Hector! What happened?\NWhere are you going?
+Dialogue: 0,0:09:48.26,0:09:50.93,Default,,0,0,0,,Tell her you are wanted in Redmire.
+Dialogue: 0,0:09:51.01,0:09:52.55,Default,,0,0,0,,I'm wanted in Redmire.
+Dialogue: 0,0:09:52.63,0:09:58.34,Default,,0,0,0,,- You've been called back urgently.\N- I've been called back urgently, and…
+Dialogue: 0,0:09:58.42,0:10:01.30,Default,,0,0,0,,And you have to leave tonight.\NDo I have to think of everything?
+Dialogue: 0,0:10:01.38,0:10:04.26,Default,,0,0,0,,Hector, the city is surrounded.\NYou'll never get out.
+Dialogue: 0,0:10:04.34,0:10:06.42,Default,,0,0,0,,We have to stay together\Nif you want to live.
+Dialogue: 0,0:10:06.51,0:10:08.64,Default,,0,0,0,,- I… I'll take my chances.\N- [scoffs]
+Dialogue: 0,0:10:09.51,0:10:11.51,Default,,0,0,0,,[townspeople screaming]
+Dialogue: 0,0:10:12.63,0:10:14.21,Default,,0,0,0,,Well, that was easy.
+Dialogue: 0,0:10:14.30,0:10:16.51,Default,,0,0,0,,They really have no use for you,
+Dialogue: 0,0:10:16.59,0:10:19.76,Default,,0,0,0,,not even your beloved Drew.
+Dialogue: 0,0:10:20.34,0:10:21.72,Default,,0,0,0,,Say that again.
+Dialogue: 0,0:10:21.80,0:10:24.72,Default,,0,0,0,,Your friends don't need you.
+Dialogue: 0,0:10:24.80,0:10:25.80,Default,,0,0,0,,But…
+Dialogue: 0,0:10:26.42,0:10:28.21,Default,,0,0,0,,But what if I need them?
+Dialogue: 0,0:10:28.71,0:10:32.13,Default,,0,0,0,,What if I need to stay and fight\Nbecause they're real,
+Dialogue: 0,0:10:32.21,0:10:35.96,Default,,0,0,0,,and you're nothing more\Nthan a spiteful whisper in my ear?
+Dialogue: 0,0:10:38.84,0:10:41.01,Default,,0,0,0,,Your Majesty! Your Majesty!
+Dialogue: 0,0:10:42.51,0:10:44.51,Default,,0,0,0,,[suspenseful music playing]
+Dialogue: 0,0:10:45.01,0:10:46.30,Default,,0,0,0,,[Drew and Trent grunting]
+Dialogue: 0,0:10:46.38,0:10:49.34,Default,,0,0,0,,Where's Gretchen?\NWhat have you done with Whitley?
+Dialogue: 0,0:10:49.42,0:10:50.92,Default,,0,0,0,,They're both Orsino's now.
+Dialogue: 0,0:10:51.51,0:10:53.22,Default,,0,0,0,,Was this your entire plan?
+Dialogue: 0,0:10:53.30,0:10:55.22,Default,,0,0,0,,You fell for it, didn't you?
+Dialogue: 0,0:10:55.71,0:10:58.54,Default,,0,0,0,,You always were gullible. [shouts, grunts]
+Dialogue: 0,0:10:58.63,0:11:01.80,Default,,0,0,0,,What about you?\NEverything the Lions told you is a lie.
+Dialogue: 0,0:11:01.88,0:11:03.84,Default,,0,0,0,,They've done this to both of us.
+Dialogue: 0,0:11:07.88,0:11:11.59,Default,,0,0,0,,Believe me, I've thought of nothing else\Nsince the day you left.
+Dialogue: 0,0:11:14.96,0:11:17.38,Default,,0,0,0,,[both continue grunting]
+Dialogue: 0,0:11:20.42,0:11:22.09,Default,,0,0,0,,[guard screaming]
+Dialogue: 0,0:11:22.17,0:11:23.05,Default,,0,0,0,,[Trent] Come here.
+Dialogue: 0,0:11:23.13,0:11:24.26,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:11:25.88,0:11:27.80,Default,,0,0,0,,Who's driving this thing?
+Dialogue: 0,0:11:27.88,0:11:28.84,Default,,0,0,0,,No one!
+Dialogue: 0,0:11:32.96,0:11:34.21,Default,,0,0,0,,[soldier] Stop!
+Dialogue: 0,0:11:34.92,0:11:35.75,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:11:39.46,0:11:40.38,Default,,0,0,0,,Come here.
+Dialogue: 0,0:11:42.42,0:11:45.42,Default,,0,0,0,,[soldier] I said, "Stop!" [screams]
+Dialogue: 0,0:11:46.21,0:11:47.13,Default,,0,0,0,,[horse neighs]
+Dialogue: 0,0:11:48.01,0:11:49.59,Default,,0,0,0,,[Trent and Drew cry out]
+Dialogue: 0,0:11:52.76,0:11:53.68,Default,,0,0,0,,[both shouting]
+Dialogue: 0,0:12:02.09,0:12:04.84,Default,,0,0,0,,- Any ideas?\N- You're asking me?
+Dialogue: 0,0:12:04.92,0:12:06.67,Default,,0,0,0,,- [Trent shouting]\N- Keep still.
+Dialogue: 0,0:12:07.26,0:12:09.76,Default,,0,0,0,,[whispering] My idea is to keep still.
+Dialogue: 0,0:12:09.84,0:12:10.92,Default,,0,0,0,,[wheels creaking]
+Dialogue: 0,0:12:11.88,0:12:12.80,Default,,0,0,0,,[both shout]
+Dialogue: 0,0:12:16.26,0:12:17.09,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:24.30,0:12:25.22,Default,,0,0,0,,[panting]
+Dialogue: 0,0:12:25.30,0:12:26.13,Default,,0,0,0,,Your eyes.
+Dialogue: 0,0:12:27.17,0:12:28.50,Default,,0,0,0,,- [Drew straining]\N- Oh…
+Dialogue: 0,0:12:29.92,0:12:30.84,Default,,0,0,0,,[Drew panting]
+Dialogue: 0,0:12:30.92,0:12:32.17,Default,,0,0,0,,I can't reach it.
+Dialogue: 0,0:12:32.26,0:12:33.43,Default,,0,0,0,,Unless…
+Dialogue: 0,0:12:33.51,0:12:35.14,Default,,0,0,0,,- Unless I change.\N- No!
+Dialogue: 0,0:12:35.21,0:12:37.59,Default,,0,0,0,,- Do you wanna get out of here or not?\N- I mean it.
+Dialogue: 0,0:12:37.67,0:12:39.63,Default,,0,0,0,,Do not become that thing. [gasps]
+Dialogue: 0,0:12:42.21,0:12:43.59,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:12:53.38,0:12:55.26,Default,,0,0,0,,[both shouting]
+Dialogue: 0,0:12:58.84,0:13:00.80,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:13:00.88,0:13:02.92,Default,,0,0,0,,[both panting]
+Dialogue: 0,0:13:08.80,0:13:09.97,Default,,0,0,0,,You saved me.
+Dialogue: 0,0:13:10.96,0:13:14.79,Default,,0,0,0,,We're brothers.\NThat's just how it works. [sighs]
+Dialogue: 0,0:13:16.42,0:13:17.34,Default,,0,0,0,,[Drew cries out]
+Dialogue: 0,0:13:17.42,0:13:18.46,Default,,0,0,0,,Not anymore.
+Dialogue: 0,0:13:19.88,0:13:21.05,Default,,0,0,0,,[yells]
+Dialogue: 0,0:13:24.71,0:13:25.75,Default,,0,0,0,,[panting]
+Dialogue: 0,0:13:25.84,0:13:26.76,Default,,0,0,0,,[Trent yells]
+Dialogue: 0,0:13:27.88,0:13:30.76,Default,,0,0,0,,[dark music playing]
+Dialogue: 0,0:13:38.80,0:13:39.88,Default,,0,0,0,,[crossbow loads]
+Dialogue: 0,0:13:39.96,0:13:42.59,Default,,0,0,0,,No. Let them come.
+Dialogue: 0,0:13:42.67,0:13:46.67,Default,,0,0,0,,As you wish, Your Highness.
+Dialogue: 0,0:13:47.46,0:13:49.17,Default,,0,0,0,,[people yelling]
+Dialogue: 0,0:13:50.80,0:13:52.01,Default,,0,0,0,,[Duke Bergan grunts]
+Dialogue: 0,0:13:52.55,0:13:53.68,Default,,0,0,0,,[grunts again]
+Dialogue: 0,0:13:58.71,0:14:00.42,Default,,0,0,0,,[soldier yelling]
+Dialogue: 0,0:14:00.51,0:14:01.59,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:03.34,0:14:05.30,Default,,0,0,0,,- Manfred?\N- Let's go!
+Dialogue: 0,0:14:13.63,0:14:14.51,Default,,0,0,0,,Manfred!
+Dialogue: 0,0:14:19.92,0:14:23.75,Default,,0,0,0,,What now? Bergan, what are your orders?
+Dialogue: 0,0:14:25.63,0:14:29.13,Default,,0,0,0,,[somber music playing]
+Dialogue: 0,0:14:37.80,0:14:39.22,Default,,0,0,0,,[pounding on door]
+Dialogue: 0,0:14:41.30,0:14:43.76,Default,,0,0,0,,[fireballs whistling]
+Dialogue: 0,0:14:43.84,0:14:45.09,Default,,0,0,0,,We run.
+Dialogue: 0,0:14:45.17,0:14:46.21,Default,,0,0,0,,What?
+Dialogue: 0,0:14:46.30,0:14:49.01,Default,,0,0,0,,The queen was right. [grunts]
+Dialogue: 0,0:14:49.09,0:14:50.09,Default,,0,0,0,,We have to leave.
+Dialogue: 0,0:14:50.88,0:14:52.80,Default,,0,0,0,,Prepare to evacuate the city.
+Dialogue: 0,0:14:52.88,0:14:54.96,Default,,0,0,0,,Bergan, wait. Where are you going?
+Dialogue: 0,0:14:55.05,0:14:57.51,Default,,0,0,0,,I made myself a promise. Remember?
+Dialogue: 0,0:14:57.59,0:14:59.63,Default,,0,0,0,,One I intend to keep.
+Dialogue: 0,0:15:09.42,0:15:10.75,Default,,0,0,0,,You remind me of home.
+Dialogue: 0,0:15:10.84,0:15:14.13,Default,,0,0,0,,The night all this began.\NIt's all because of me.
+Dialogue: 0,0:15:14.21,0:15:15.04,Default,,0,0,0,,Gretchen.
+Dialogue: 0,0:15:15.13,0:15:18.17,Default,,0,0,0,,People don't get themselves kidnapped.\NThis was done to you.
+Dialogue: 0,0:15:18.26,0:15:22.22,Default,,0,0,0,,Right. Because I'm the princess.\NThe one that everyone else has to save.
+Dialogue: 0,0:15:22.30,0:15:23.51,Default,,0,0,0,,You're more than that.
+Dialogue: 0,0:15:23.59,0:15:26.72,Default,,0,0,0,,Drew escaped.\NWhitley's still alive because of you.
+Dialogue: 0,0:15:26.80,0:15:29.34,Default,,0,0,0,,And I swear I will get you out of here.
+Dialogue: 0,0:15:30.30,0:15:31.93,Default,,0,0,0,,Maybe I'll get you out of here.
+Dialogue: 0,0:15:38.01,0:15:41.34,Default,,0,0,0,,Good morning, my bride.\NI trust you slept well.
+Dialogue: 0,0:15:41.42,0:15:42.80,Default,,0,0,0,,Stay away from me.
+Dialogue: 0,0:15:43.38,0:15:45.71,Default,,0,0,0,,She's overwhelmed. Poor thing.
+Dialogue: 0,0:15:46.51,0:15:47.72,Default,,0,0,0,,Still no sign of Trent?
+Dialogue: 0,0:15:48.30,0:15:53.05,Default,,0,0,0,,- Huh. Your guard has failed you, Orsino.\N- We expect him any moment.
+Dialogue: 0,0:15:53.13,0:15:57.59,Default,,0,0,0,,And you will have front-row seats\Nat the Wolf's execution.
+Dialogue: 0,0:15:58.17,0:15:59.00,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:59.09,0:16:00.76,Default,,0,0,0,,[growls angrily]
+Dialogue: 0,0:16:00.84,0:16:02.34,Default,,0,0,0,,[Drew and Trent grunting]
+Dialogue: 0,0:16:06.76,0:16:08.47,Default,,0,0,0,,[both panting]
+Dialogue: 0,0:16:14.09,0:16:15.92,Default,,0,0,0,,[poignant music playing]
+Dialogue: 0,0:16:16.01,0:16:17.01,Default,,0,0,0,,[Trent yells]
+Dialogue: 0,0:16:17.88,0:16:19.76,Default,,0,0,0,,[Orsino growls]
+Dialogue: 0,0:16:19.84,0:16:21.84,Default,,0,0,0,,Finish him!
+Dialogue: 0,0:16:21.92,0:16:24.05,Default,,0,0,0,,[Trent panting]
+Dialogue: 0,0:16:24.13,0:16:26.46,Default,,0,0,0,,- [dark music playing]\N- [Trent shouts]
+Dialogue: 0,0:16:29.05,0:16:30.43,Default,,0,0,0,,I can't.
+Dialogue: 0,0:16:31.71,0:16:34.84,Default,,0,0,0,,We're brothers. That's just how it works.
+Dialogue: 0,0:16:34.92,0:16:36.84,Default,,0,0,0,,[growls angrily]
+Dialogue: 0,0:16:36.92,0:16:39.09,Default,,0,0,0,,Do something!
+Dialogue: 0,0:16:39.17,0:16:41.17,Default,,0,0,0,,[suspenseful music playing]
+Dialogue: 0,0:16:42.42,0:16:43.42,Default,,0,0,0,,[Gretchen wails]
+Dialogue: 0,0:16:44.67,0:16:45.84,Default,,0,0,0,,Lucas, no!
+Dialogue: 0,0:16:47.34,0:16:48.17,Default,,0,0,0,,[clicks]
+Dialogue: 0,0:16:49.09,0:16:50.05,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:52.59,0:16:54.38,Default,,0,0,0,,- [gasps]\N- Drew!
+Dialogue: 0,0:16:55.30,0:16:56.72,Default,,0,0,0,,- [Trent cries out]\N- No!
+Dialogue: 0,0:16:57.46,0:16:58.75,Default,,0,0,0,,[Trent screaming]
+Dialogue: 0,0:16:58.84,0:17:00.38,Default,,0,0,0,,[both grunt]
+Dialogue: 0,0:17:00.46,0:17:01.38,Default,,0,0,0,,Hold on!
+Dialogue: 0,0:17:09.13,0:17:10.51,Default,,0,0,0,,[Orsino growls]
+Dialogue: 0,0:17:11.76,0:17:13.22,Default,,0,0,0,,You…
+Dialogue: 0,0:17:13.80,0:17:14.76,Default,,0,0,0,,[Gretchen gasps]
+Dialogue: 0,0:17:16.17,0:17:17.84,Default,,0,0,0,,- [Gretchen screams]\N- No! Gretchen!
+Dialogue: 0,0:17:22.17,0:17:24.55,Default,,0,0,0,,- No!\N- [Gretchen screams]
+Dialogue: 0,0:17:26.38,0:17:27.30,Default,,0,0,0,,[body thuds]
+Dialogue: 0,0:17:27.38,0:17:29.09,Default,,0,0,0,,[Gretchen sobbing]
+Dialogue: 0,0:17:31.67,0:17:32.63,Default,,0,0,0,,No!
+Dialogue: 0,0:17:33.21,0:17:36.54,Default,,0,0,0,,Don't look so surprised, Princess.
+Dialogue: 0,0:17:36.63,0:17:40.67,Default,,0,0,0,,You cross the prince, you pay the price.
+Dialogue: 0,0:17:42.38,0:17:46.59,Default,,0,0,0,,You take this as a warning.\NNever stand in my way again.
+Dialogue: 0,0:17:57.38,0:17:59.38,Default,,0,0,0,,[closing theme music playing]
+Dialogue: 0,0:18:43.30,0:18:44.30,Default,,0,0,0,,{\an8}[music fades out]
